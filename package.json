@@ -1,0 +1,44 @@
+{
+  "name": "mcp-usdt-address-validator",
+  "version": "1.0.0",
+  "mcpName": "io.github.turnazeynep081/mcp-usdt-address-validator",
+  "description": "Validate USDT wallet address formats across supported networks.",
+  "keywords": [
+    "usdt",
+    "address",
+    "validator",
+    "trc20",
+    "erc20",
+    "wallet",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Zeynep Turna",
+    "email": "turnazeynep081@users.noreply.github.com"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-usdt-address-validator": "index.mjs"
+  },
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/turnazeynep081/mcp-usdt-address-validator.git"
+  },
+  "homepage": "https://heleket-invoice-archive.net/?mode=admin"
+}

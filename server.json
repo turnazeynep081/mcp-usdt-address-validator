@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turnazeynep081/mcp-usdt-address-validator",
+  "title": "USDT Address Validator",
+  "description": "Validate USDT wallet address formats across supported networks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://heleket-invoice-archive.net/?mode=admin",
+  "repository": {
+    "url": "https://github.com/turnazeynep081/mcp-usdt-address-validator",
+    "source": "github",
+    "id": "1511237315"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-usdt-address-validator",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx"
+    }
+  ]
+}
